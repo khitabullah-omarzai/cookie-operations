@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookie Operations</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="container">
+        <h2>Cookies</h2>
+
+        <div class="button-grid">
+          <button onclick="setCookie1()">Set Cookie1</button>
+          <button onclick="getCookie1()">Get Cookie1</button>
+          <button onclick="deleteCookie1()">Delete Cookie1</button>
+
+          <button onclick="setCookie2()">Set Cookie2</button>
+          <button onclick="getCookie2()">Get Cookie2</button>
+          <button onclick="deleteCookie2()">Delete Cookie2</button>
+        </div>
+
+        <div class="full-button-row">
+          <button class="full-button" onclick="displayAllCookies()">
+            Display all cookies
+          </button>
+        </div>
+
+        <div id="output">Output will be shown here.</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
